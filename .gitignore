@@ -1,0 +1,95 @@
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints/*
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.pytest_cache/
+.mypy_cache/
+
+# Environment
+.env
+.env.local
+*.env*
+!.env.example
+
+# Dependencies
+venv/
+.venv/
+env/
+ENV/
+.venv.bak/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Icon?
+.directory
+.fseventsd
+.svn/
+.git/
+*.tmp
+*.temp
+*.bak
+*.backup
+
+# Testing
+htmlcov/
+.tox/
+.nox/
+coverage/
+.coverage.*
+
+# Docs
+docs/_build/
+
+# Jupyter
+.nbproject/
+.dap/
+.dvc/
+.ipython/
+.jupyter/
